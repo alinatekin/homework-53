@@ -15,7 +15,7 @@ const AddTaskForm = ({ onAddTask }: AddTaskFormProps) => {
     };
 
     return (
-        <div style={{ marginBottom: "20px" }}>
+        <div className="add-task-form">
             <input
                 value={text}
                 onChange={(e) => setText(e.target.value)}
